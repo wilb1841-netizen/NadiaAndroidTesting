@@ -33,7 +33,7 @@ jobs:
 
 
       - name: Install compile SDK
-        uses: sdkmanger"platforms:android-37.1" "platform-tools"
+        uses: sdkmanager "platforms;android-37.1" "platform-tools"
 
       - name: setup Gradle Caching
         uses: gradle/actions/setup-gradle@v5
